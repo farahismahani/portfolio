@@ -1,13 +1,23 @@
-# portfolio
-Farah's bits you wouldn’t want to miss.
-Get to know me, layer by layer.
+Farah Ismahani | Portfolio
 
-First impressions?
-![image](https://github.com/user-attachments/assets/19a866d2-d623-4fc5-8193-d1224f71f5e6)
+Personal portfolio of Nur Farah Ismahani binti Mohd Faizal: Project Analyst and freelance full-stack engineer (Flutter, Laravel, Firebase).
 
-Look a little closer.
-![image](https://github.com/user-attachments/assets/1b79b71f-ed51-4b41-9b2b-456d7a9fc2f2)
+Live site:  https://farahismahani.github.io/portfolio/
 
-There's always more beneath the surface.
-![image](https://github.com/user-attachments/assets/6eeae7f0-ff5b-4788-9006-240340b2a331)
+Pages
+
+-  Home : introduction, featured projects and availability for freelance work
+-  About : background, key numbers and skills
+-  Resume : CV with experience, education, projects and skills
+-  Journey : photo timeline from foundation studies to my current role
+-  Projects : coursework and client projects, with links to the code
+-  Contact : email and LinkedIn
+
+Open to freelance
+
+Website revamps and system development. Get in touch through the Contact page.
+
+Built with
+
+HTML, CSS and JavaScript on Bootstrap 5, with AOS, Swiper, Typed.js, PureCounter and GLightbox. Hosted on GitHub Pages.
 
